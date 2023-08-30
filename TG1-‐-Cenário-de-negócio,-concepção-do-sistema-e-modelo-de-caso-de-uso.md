@@ -14,32 +14,32 @@
 
 ### Casos de uso de forma resumida:
 
-Acompanhar Pedido em Tempo Real:
-Ator Principal: Cliente
+Caso de Uso: Acompanhar Pedido em Tempo Real\n
+Ator: Cliente\n
 Descrição: O cliente loga no aplicativo e navega até a seção "Meus Pedidos". Ele seleciona um pedido em andamento e pode acompanhar o status em tempo real, desde a preparação até a entrega. O sistema exibe atualizações como "Preparando", "Saiu para Entrega" e "Entregue".
 
-Caso de Uso: Preparar Pedido
-Ator: Funcionário
+Caso de Uso: Preparar Pedido\n
+Ator: Funcionário\n
 Descrição: O funcionário da pizzaria recebe um pedido confirmado no sistema. Ele acessa os detalhes do pedido, prepara a pizza de acordo com as especificações do cliente, embala o pedido de forma adequada e informa ao sistema que o pedido está pronto para a entrega.
 
-Caso de Uso: Atualizar Status do Pedido
-Ator: Funcionário
+Caso de Uso: Atualizar Status do Pedido\n
+Ator: Funcionário\n
 Descrição: O funcionário responsável por preparar os pedidos atualiza o status de um pedido no sistema conforme o progresso da preparação. Os status incluem "Preparando", "Aguardando Entrega" e "Pronto para Entrega". Isso mantém os demais funcionários e o cliente informados sobre o progresso do pedido.
 
-Caso de Uso: Pagar
-Ator: Cliente
+Caso de Uso: Pagar\n
+Ator: Cliente\n
 Descrição: O cliente seleciona o método de pagamento desejado, insere os detalhes necessários, confirma a transação e efetua o pagamento do pedido através do sistema de pagamento interno do aplicativo.
 
-Caso de Uso: Cancelar Pedido
-Ator: Cliente
+Caso de Uso: Cancelar Pedido\n
+Ator: Cliente\n
 Descrição: O cliente tem a opção de cancelar um pedido já feito. Ele acessa o pedido em andamento, seleciona a opção de cancelamento e confirma a ação. O sistema registra o cancelamento e atualiza o status do pedido.
 
-Caso de Uso: Acessar Histórico de Pedido
-Ator: Cliente
+Caso de Uso: Acessar Histórico de Pedido\n
+Ator: Cliente\n
 Descrição: O cliente pode acessar o histórico de pedidos anteriores feitos através do aplicativo. Ele navega para a seção "Histórico de Pedidos", visualiza a lista de pedidos anteriores e pode obter detalhes sobre cada pedido, como itens solicitados, data e status de entrega.
 
 ### Especificação de caso de uso:
-![image](https://github.com/TalesHernandes/ProjetoDSII/assets/119443598/c807e279-b87d-4bfd-8f31-9dd2751d0986)
+![image](https://github.com/TalesHernandes/ProjetoDSII/assets/119443598/c807e279-b87d-4bfd-8f31-9dd2751d0986)\n
 ![image](https://github.com/TalesHernandes/ProjetoDSII/assets/119443598/3b18a4fd-e547-4e82-b99e-7baaa4f7e32d)
 
 ### Diagrama de caso de uso
