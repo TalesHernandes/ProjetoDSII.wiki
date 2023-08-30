@@ -52,7 +52,7 @@ Descrição: O cliente pode acessar o histórico de pedidos anteriores feitos at
 ************************************************
 ### Especificação de caso de uso:
 ![image](https://github.com/TalesHernandes/ProjetoDSII/assets/119443598/c807e279-b87d-4bfd-8f31-9dd2751d0986)
-![image](https://github.com/TalesHernandes/ProjetoDSII/assets/119443598/bddbe42b-97bb-48c7-b86f-a447f697c509)
+![image](https://github.com/TalesHernandes/ProjetoDSII/assets/119443598/30f3cf9e-cc94-4272-86bc-02c4be626059)
 
 ### Diagrama de caso de uso
 ![image](https://github.com/TalesHernandes/ProjetoDSII/assets/119443598/0835755c-a54a-4d6b-90fd-ea55851bf999)
