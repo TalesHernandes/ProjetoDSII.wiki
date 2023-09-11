@@ -20,7 +20,10 @@ Na segunda tela do protótipo, fornecemos uma visão geral detalhada do pedido d
 Terceira Tela: Cadastro do Cliente
 A terceira tela é dedicada ao cadastro do cliente, uma parte crucial para garantir uma experiência personalizada e eficiente. Esta tela é dividida em quatro menus distintos, cada um deles acessível com facilidade. Os menus podem incluir opções como:
 
-* Histórico: Onde o cliente pode visualizar o histórico de pedidos anteriores.
-* Endereços: Onde o cliente pode adicionar ou alterar os endereços de entrega.
-* Pagamentos: Onde o cliente pode adicionar ou selecionar um método de pagamento preferido.
-* Meus Dados: Onde o cliente insere informações como nome, CPF, e-mail e telefone.
+Histórico: Onde o cliente pode visualizar o histórico de pedidos anteriores.
+***
+Endereços: Onde o cliente pode adicionar ou alterar os endereços de entrega.
+***
+Pagamentos: Onde o cliente pode adicionar ou selecionar um método de pagamento preferido.
+Meus Dados: Onde o cliente insere informações como nome, CPF, e-mail e telefone.
+
