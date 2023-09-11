@@ -25,5 +25,6 @@ Histórico: Onde o cliente pode visualizar o histórico de pedidos anteriores.
 Endereços: Onde o cliente pode adicionar ou alterar os endereços de entrega.
 ***
 Pagamentos: Onde o cliente pode adicionar ou selecionar um método de pagamento preferido.
+***
 Meus Dados: Onde o cliente insere informações como nome, CPF, e-mail e telefone.
 
