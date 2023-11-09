@@ -1,6 +1,6 @@
-![DiagramaDeSequenciaDelivery-1](https://github.com/TalesHernandes/ProjetoDSII/assets/119443598/86446247-4b68-45c5-9947-747253c3fa4c)
+![TG4 DiagramaDeSequencia PPTF-1](https://github.com/TalesHernandes/ProjetoDSII/assets/119443598/771b34b9-75be-4f0c-8d3f-606867cc62fa)
 
-[DiagramaDeSequenciaDelivery.pdf](https://github.com/TalesHernandes/ProjetoDSII/files/13302899/DiagramaDeSequenciaDelivery.pdf)
+[TG4 DiagramaDeSequencia PPTF.pdf](https://github.com/TalesHernandes/ProjetoDSII/files/13303253/TG4.DiagramaDeSequencia.PPTF.pdf)
 
 Para a produção deste diagrama, os padrões GRASP aplicados foram:
     • Criador
