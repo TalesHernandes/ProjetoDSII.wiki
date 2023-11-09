@@ -1,3 +1,5 @@
+![DiagramaDeSequenciaDelivery-1](https://github.com/TalesHernandes/ProjetoDSII/assets/119443598/86446247-4b68-45c5-9947-747253c3fa4c)
+
 [DiagramaDeSequenciaDelivery.pdf](https://github.com/TalesHernandes/ProjetoDSII/files/13302899/DiagramaDeSequenciaDelivery.pdf)
 
 Para a produção deste diagrama, os padrões GRASP aplicados foram:
